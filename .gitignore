@@ -1,0 +1,5 @@
+# ignore node_module after npm install
+/node_modules
+
+# dotenv
+.env
