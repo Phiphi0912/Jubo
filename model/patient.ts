@@ -2,6 +2,7 @@
 import { Document, Schema, model } from 'mongoose';
 
 export interface Patient extends Document {
+  id: string;
   name: string;
   createdByUser: string;
   updatedByUser: string;
@@ -10,6 +11,7 @@ export interface Patient extends Document {
 }
 
 const patientSchema = new Schema<Patient>({
+  id: { type: String, required: true },
   name: { type: String, required: true },
   createdByUser: { type: String, required: true },
   updatedByUser: { type: String, required: true },

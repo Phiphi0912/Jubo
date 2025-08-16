@@ -7,32 +7,42 @@ module.exports = {
         {
           patientId: '1',
           message: '超過120請施打8u',
-          createdByUser: '1',
-          updatedByUser: '1',
+          createdByUser: 'louis',
+          updatedByUser: 'louis',
+          createdAt: new Date(),
+          updatedAt: new Date(),
         },
         {
           patientId: '2',
           message: '超過120請施打7u',
-          createdByUser: '1',
-          updatedByUser: '1',
+          createdByUser: 'louis',
+          updatedByUser: 'louis',
+          createdAt: new Date(),
+          updatedAt: new Date(),
         },
         {
           patientId: '3',
           message: '超過120請施打6u',
-          createdByUser: '1',
-          updatedByUser: '1',
+          createdByUser: 'louis',
+          updatedByUser: 'louis',
+          createdAt: new Date(),
+          updatedAt: new Date(),
         },
         {
           patientId: '4',
           message: '超過120請施打5u',
-          createdByUser: '1',
-          updatedByUser: '1',
+          createdByUser: 'louis',
+          updatedByUser: 'louis',
+          createdAt: new Date(),
+          updatedAt: new Date(),
         },
         {
           patientId: '5',
           message: '超過120請施打4u',
-          createdByUser: '1',
-          updatedByUser: '1',
+          createdByUser: 'louis',
+          updatedByUser: 'louis',
+          createdAt: new Date(),
+          updatedAt: new Date(),
         },
       ]);
       console.log('Default orders inserted');
@@ -41,7 +51,7 @@ module.exports = {
 
   async down(db, client) {
     await db.collection('orders').deleteMany({
-      createdByUser: { $in: ['1'] },
+      createdByUser: 'louis',
     });
     console.log('Default orders removed');
   },

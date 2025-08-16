@@ -1,16 +1,12 @@
-// In this file you can configure migrate-mongo
-
+require('dotenv').config();
 const config = {
   mongodb: {
     url: process.env.MONGO_URI || 'mongodb://localhost:27017/myapp',
     databaseName: 'myapp',
-    options: {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
-    },
+    options: {},
   },
 
-  migrationsDir: 'src/migrations',
+  migrationsDir: './migrations',
 
   changelogCollectionName: 'changelog',
 

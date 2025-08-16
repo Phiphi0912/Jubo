@@ -6,8 +6,10 @@ import patient from './patients';
 
 const mainRouter = express.Router();
 
+const tokenPass = [];
+
 const routeMap = {
-  './patient': patient,
+  '/patient': patient,
 };
 
 const proceedNestedRoute = (routes, routeMapKey) => {
@@ -21,6 +23,13 @@ const proceedNestedRoute = (routes, routeMapKey) => {
         beforeAction = [],
         afterAction = [],
       } = routes[i];
+
+      const fullPath =
+        routeMapKey === '/' ? `${path}` : `${routeMapKey}${path}`;
+
+      if (!tokenPass.includes(fullPath)) {
+        beforeAction.unshift(middleware.checkToken);
+      }
 
       afterAction.push(...[middleware.errorHandler]);
 

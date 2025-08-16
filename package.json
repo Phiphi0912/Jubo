@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "main": "server.ts",
   "scripts": {
-    "start": "nodemon --exec \"ts-node -r tsconfig-paths/register\" ./server.ts"
+    "start": "nodemon --exec \"ts-node -r tsconfig-paths/register\" ./server.ts",
+    "migrate:up": "npx migrate-mongo up",
+    "migrate:down": "npx migrate-mongo down",
+    "migrate:create": "npx migrate-mongo create"
   },
   "keywords": [],
   "author": "",
