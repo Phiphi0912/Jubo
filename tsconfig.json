@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "experimentalDecorators": true,
+    "sourceMap": true,
+    "target": "es2021",
+    "lib": ["es2021"],
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "plugins": [{ "transform": "typescript-transform-paths" }]
+  },
+  "include": ["*.ts", "app/"],
+  "exclude": ["node_modules"]
+}

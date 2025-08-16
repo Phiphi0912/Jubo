@@ -3,3 +3,5 @@
 
 # dotenv
 .env
+
+/mongo-data
